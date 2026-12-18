@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410"><defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f4b56e"/><stop offset="1" stop-color="#bc647a"/></linearGradient>
+ <linearGradient id="shine" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-40%" width="170%" height="200%"><feGaussianBlur stdDeviation="13"/></filter>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".13"/></pattern>
+ </defs><rect width="680" height="410" fill="url(#bg)"/><rect width="680" height="410" fill="url(#grid)"/><defs><linearGradient id="ribbon" x2="1" y2="1"><stop stop-color="#fff1bd"/><stop offset=".4" stop-color="#f99b73"/><stop offset="1" stop-color="#9e476e"/></linearGradient></defs>
+ <g fill="none" stroke="url(#ribbon)" stroke-width="27" stroke-linecap="round">
+ <path d="M98 284C199 75 287 79 371 202S512 307 590 115"/>
+ <path d="M98 318C199 109 287 113 371 236S512 341 590 149"/>
+ <path d="M98 250C199 41 287 45 371 168S512 273 590 81"/>
+ </g><rect x="30" y="25" width="145" height="39" rx="19" fill="#3a263c" /><text x="48" y="51" fill="#fff4dc" font-family="Arial, sans-serif" font-size="19" font-weight="700" >Flowbee</text><text x="36" y="380" fill="#4c3341" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2">WEB PLATFORM</text></svg>

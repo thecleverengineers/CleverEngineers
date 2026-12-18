@@ -1,0 +1,32 @@
+.account-main{padding-block:45px 90px;max-width:1100px}
+.account-title{font-size:clamp(44px,6vw,78px);letter-spacing:-.075em;line-height:1;margin:14px 0}
+.account-intro{color:var(--muted);line-height:1.55}
+.auth-card,.editor-card{border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:clamp(22px,4vw,44px)}
+.auth-card{max-width:490px;margin:20px auto}
+.auth-switch,.dashboard-nav,.form-actions,.panel-heading,.dashboard-heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.auth-switch,.dashboard-nav{margin:24px 0}
+.auth-switch button,.dashboard-nav button,.small-button{border:1px solid #cbd0ca;background:transparent;border-radius:100px;padding:10px 15px;font-weight:700;font-size:14px}
+.auth-switch button[aria-pressed=true],.dashboard-nav button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.field{display:flex;flex-direction:column;gap:7px;margin:0 0 16px;font-weight:700;font-size:13px}
+.field input,.field textarea,.field select{width:100%;border:1px solid #c9cec8;border-radius:10px;background:#fff;color:var(--ink);font:400 15px Inter,Arial,sans-serif;padding:12px 13px;min-width:0}
+.field textarea{min-height:85px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{outline:2px solid var(--blue);outline-offset:1px}
+.field-hint{font-size:13px;color:var(--muted)}
+.form-message{min-height:1em;color:#286648;font-size:14px;line-height:1.5}
+.form-message.error,.danger{color:#a62929}
+.dashboard-heading,.panel-heading{justify-content:space-between}
+.dashboard-nav{border-bottom:1px solid var(--line);padding-bottom:20px}
+.panel-heading h2,.editor-card h2{font-size:32px;letter-spacing:-.06em;margin:0 0 12px}
+.editor-card h3{font-size:20px;margin:22px 0 12px}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.admin-list{display:grid;gap:10px}
+.admin-row{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:15px;padding:12px;background:#fff}
+.admin-row img{width:76px;height:48px;object-fit:cover;border-radius:8px}
+.row-text{flex:1;min-width:0;overflow-wrap:anywhere}
+.row-text strong,.row-text small{display:block}
+.row-text small{margin-top:4px;color:var(--muted)}
+.skill-edit{border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 14px}
+.skill-edit legend{font-weight:700;font-size:12px}
+.check-field{display:flex;align-items:center;gap:8px;margin:15px 0;font-weight:700}
+button:disabled{opacity:.6;cursor:wait}
+@media(max-width:650px){.form-grid{grid-template-columns:1fr}.admin-row{flex-wrap:wrap}.admin-row img{width:56px;height:38px}.account-main{padding-block:26px 60px}}
